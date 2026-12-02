@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ticket Board</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand-mark" aria-hidden="true">▥</span>
+    <span>Workspace <span class="breadcrumb" aria-hidden="true">/</span> <strong>Board</strong></span>
+    <span class="local-label">Local workspace</span>
+  </header>
+  <main>
+    <div class="intro">
+      <div>
+        <p class="eyebrow">YOUR WORK</p>
+        <h1>Ticket Board</h1>
+        <p class="subtitle">Move work forward and keep its details in one place.</p>
+      </div>
+      <div class="actions">
+        <button id="import-button" class="secondary" type="button">Import Markdown</button>
+        <input id="import-files" type="file" accept=".md,.markdown,text/markdown" multiple hidden>
+        <button id="new-ticket" class="primary" type="button">+ New ticket</button>
+      </div>
+    </div>
+    <div class="toolbar">
+      <input id="search" type="search" aria-label="Search tickets" placeholder="Search tickets…">
+      <span id="summary" class="muted"></span>
+    </div>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <div id="board" class="board" aria-label="Ticket board"></div>
+  </main>
+
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="ticket-form">
+      <header class="editor-header">
+        <div>
+          <p id="ticket-number" class="eyebrow" hidden></p>
+          <h2 id="editor-title">New ticket</h2>
+        </div>
+        <button id="close-editor" class="secondary" type="button" aria-label="Close ticket">×</button>
+      </header>
+      <label>Title <input name="title" required maxlength="200" autofocus></label>
+      <div class="editor-row">
+        <label>Status
+          <select name="status">
+            <option value="todo">To Do</option>
+            <option value="progress">In Progress</option>
+            <option value="uat">UAT</option>
+            <option value="done">Done</option>
+          </select>
+        </label>
+        <label>Priority
+          <select name="priority"><option>Low</option><option>Medium</option><option>High</option></select>
+        </label>
+      </div>
+      <label>Notes <textarea name="notes" rows="9" maxlength="1000000" placeholder="Add details, steps, meeting notes, or a checklist…"></textarea></label>
+      <label>Ticket link <input name="link" type="url" maxlength="2000" placeholder="https://… (optional)"></label>
+      <a id="open-link" target="_blank" rel="noopener noreferrer" hidden>Open saved ticket link ↗</a>
+      <p id="source" class="muted" hidden></p>
+      <p id="editor-error" class="notice error" role="alert" hidden></p>
+      <footer class="editor-footer">
+        <button id="delete-ticket" class="danger" type="button" hidden>Delete ticket</button>
+        <button class="primary" type="submit">Save ticket</button>
+      </footer>
+    </form>
+  </dialog>
+</body>
+</html>
