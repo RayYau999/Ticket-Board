@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Task 1",
+    "notes": "task1 note",
+    "link": "",
+    "source": "task1.md",
+    "status": "todo",
+    "priority": "Medium",
+    "id": "5363dd9d-cbdc-48e4-a47e-ba71c23e9e88",
+    "number": 1
+  },
+  {
+    "title": "Task 2",
+    "notes": "task2 note",
+    "link": "",
+    "source": "task2.md",
+    "status": "todo",
+    "priority": "Medium",
+    "id": "1e97d250-6e73-4cae-be5f-d9b72fbff114",
+    "number": 2
+  }
+]
