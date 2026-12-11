@@ -7,7 +7,7 @@ const { execFile } = require('node:child_process');
 const host = '127.0.0.1';
 const port = Number(process.env.PORT || 4173);
 const dataFile = path.join(__dirname, 'data', 'tickets.json');
-const statuses = ['todo', 'progress', 'uat', 'done'];
+const statuses = ['todo', 'progress', 'uat', 'uat-done', 'done'];
 const priorities = ['Low', 'Medium', 'High'];
 const assets = {
   '/': ['index.html', 'text/html'],

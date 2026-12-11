@@ -70,7 +70,7 @@ input, select, textarea {
 .notice { border-radius: .5rem; padding: .65rem .8rem; background: #eaf1ff; color: #193b91; }
 .notice.error { background: #fff0f2; color: #9c2233; }
 
-.board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; align-items: stretch; }
+.board { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; align-items: stretch; }
 .lane {
   min-height: 23rem;
   min-width: 0;
@@ -85,6 +85,7 @@ input, select, textarea {
 .lane-header::before { content: ''; width: .55rem; height: .55rem; border-radius: 50%; background: #727d90; }
 .progress .lane-header::before { background: #3668db; }
 .uat .lane-header::before { background: #7952bd; }
+.uat-done .lane-header::before { background: #087e8b; }
 .done .lane-header::before { background: #25845c; }
 .count { border-radius: 1rem; background: #dde4ee; color: #40506a; padding: .12rem .45rem; font-size: .75rem; }
 .lane-add { margin-left: auto; padding: .1rem .5rem; background: transparent; color: #344661; border: 0; border-radius: .35rem; font-size: 1.25rem; }

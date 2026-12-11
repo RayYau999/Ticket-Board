@@ -2,6 +2,7 @@ const columns = [
   { id: 'todo', name: 'To Do', empty: 'No tickets to do' },
   { id: 'progress', name: 'In Progress', empty: 'No tickets in progress' },
   { id: 'uat', name: 'UAT', empty: 'No tickets in UAT' },
+  { id: 'uat-done', name: 'UAT Done', empty: 'No tickets have completed UAT' },
   { id: 'done', name: 'Done', empty: 'No completed tickets' },
 ];
 
